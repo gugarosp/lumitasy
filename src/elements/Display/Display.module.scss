@@ -6,6 +6,11 @@
     border-radius: var(--rounded-corners-1x);
     background-color: var(--color-secondary-darker-700);
     text-decoration: none;
+    transition:300ms;
+
+    &:hover {
+        filter:brightness(150%);
+    }
 
     &.display-subtitle {
         height: 104px;

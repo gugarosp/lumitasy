@@ -15,6 +15,7 @@
 
     .wrapper {
         @include posterWidth(8);
+        overflow:hidden;
         flex-grow: 0;
         flex-shrink: 0;
         position: relative;
@@ -45,6 +46,11 @@
                     position: absolute;
                     right: var(--spacing-1x);
                     bottom: var(--spacing-1x);
+                    transition: filter 0.2s ease;
+
+                    &:hover{ //turns SVG icon red
+                        filter: brightness(0) saturate(100%) invert(16%) sepia(99%) saturate(7404%) hue-rotate(4deg) brightness(95%) contrast(118%);
+                    }
                 }
     
             }

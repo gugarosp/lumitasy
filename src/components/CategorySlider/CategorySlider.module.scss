@@ -26,6 +26,12 @@
             flex-grow: 0;
             flex-shrink: 0;
             line-height: 0;
+            transition:300ms;
+            overflow:hidden;
+
+            &:hover{
+                filter:brightness(70%);
+            }
         }
 
         &[data-current-page="first"] ~  .slide-backward {

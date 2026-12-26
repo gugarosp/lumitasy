@@ -9,6 +9,11 @@
         aspect-ratio: 179/254;
         background-color: var(--color-secondary-darker-800);
         object-fit: cover;
+        transition:300ms;
+
+        &:hover{
+            transform:scale(1.1);
+        }
 
         &:-moz-loading {
             visibility: hidden;
